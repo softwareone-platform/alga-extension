@@ -20,7 +20,7 @@ This produces `dist/bundle.tar.zst` and `dist/manifest.json` (a copy of the root
 
 Navigate to `https://algapsa.com/msp/extensions`.
 
-If a login form appears, sign in with the email `jacek.kruzel@softwareone.com` and the password from `CONFIG.password` in `scripts/deploy.mjs`, press **Sign in**, then navigate to the URL again. The browser usually keeps its session, so the form often does not appear.
+If a login form appears, run `printenv ALGA_EMAIL ALGA_PASSWORD` in Bash to get the email and password (the two lines of output, in that order), sign in with those values, press **Sign in**, then navigate to the URL again. The variables come from the `env` block of the gitignored `.claude/settings.local.json`. If they are not set, ask the user for the credentials instead of searching the repo for them. The browser usually keeps its session, so the form often does not appear.
 
 The page is ready when the heading **Extension Management** and the tabs **Manage** / **Install** are shown.
 
