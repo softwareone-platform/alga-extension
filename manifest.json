@@ -1,7 +1,7 @@
 {
   "name": "com.swo.extension",
   "publisher": "SoftwareOne",
-  "version": "0.0.170",
+  "version": "0.0.171",
   "runtime": "wasm-js@1",
   "capabilities": [
     "cap:context.read",
@@ -35,7 +35,30 @@
         "path": "/statements/create-invoices",
         "handler": "dist/main",
         "schedulable": true
-      }
+      },
+      { "method": "GET", "path": "/user", "handler": "dist/main" },
+      { "method": "GET", "path": "/extension", "handler": "dist/main" },
+      { "method": "POST", "path": "/extension", "handler": "dist/main" },
+      { "method": "GET", "path": "/billing-configs", "handler": "dist/main" },
+      { "method": "POST", "path": "/billing-configs", "handler": "dist/main" },
+      { "method": "GET", "path": "/alga/clients", "handler": "dist/main" },
+      { "method": "GET", "path": "/alga/services", "handler": "dist/main" },
+      { "method": "GET", "path": "/statements", "handler": "dist/main" },
+      { "method": "GET", "path": "/statements/:id", "handler": "dist/main" },
+      { "method": "POST", "path": "/statements/:id/create-invoice", "handler": "dist/main" },
+      { "method": "GET", "path": "/swo/commerce/agreements", "handler": "dist/main" },
+      { "method": "GET", "path": "/swo/commerce/agreements/:id", "handler": "dist/main" },
+      { "method": "GET", "path": "/swo/commerce/subscriptions", "handler": "dist/main" },
+      { "method": "GET", "path": "/swo/commerce/subscriptions/:id", "handler": "dist/main" },
+      { "method": "GET", "path": "/swo/commerce/orders", "handler": "dist/main" },
+      { "method": "GET", "path": "/swo/commerce/orders/:id", "handler": "dist/main" },
+      { "method": "POST", "path": "/swo/commerce/orders", "handler": "dist/main" },
+      { "method": "PUT", "path": "/swo/commerce/orders/:id", "handler": "dist/main" },
+      { "method": "POST", "path": "/swo/commerce/orders/:id/process", "handler": "dist/main" },
+      { "method": "GET", "path": "/swo/billing/statements/:id/charges", "handler": "dist/main" },
+      { "method": "GET", "path": "/swo/billing/statements/:id/attachments", "handler": "dist/main" },
+      { "method": "GET", "path": "/swo/billing/statements/:id/attachments/:attachmentId", "handler": "dist/main" },
+      { "method": "GET", "path": "/swo/accounts/accounts", "handler": "dist/main" }
     ]
   },
   "assets": [
