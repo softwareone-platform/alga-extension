@@ -139,3 +139,6 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Personal Claude Code settings (hold ALGA_EMAIL / ALGA_PASSWORD for the skills)
+.claude/settings.local.json

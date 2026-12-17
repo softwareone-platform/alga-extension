@@ -86,6 +86,23 @@ export const moduleName = {
 };
 ```
 
+## Manifest Endpoint Declarations
+
+The Alga gateway rejects any request whose method and path are not declared under `api.endpoints` in the root `manifest.json` (`404 endpoint_not_found`). The request never reaches the handler, so nothing shows in the debug console.
+
+Add a manifest entry whenever you:
+
+- register a new `route(...)`, or
+- call a new `/swo/...` path from the UI. The `/swo` route is a catch-all in the backend, but the gateway has no wildcards, so each concrete path needs its own entry.
+
+Matching rules:
+
+- The path is relative to the extension (no `/api/ext-proxy/{extensionId}` prefix).
+- The method must match exactly. HEAD is treated as GET.
+- Each segment must match exactly. Use `:name` for a dynamic segment; it matches one non-empty segment.
+- `/statements/:id` and `/statements/:id/charges` are two separate entries.
+- The query string is not part of the match.
+
 ## Code Organization
 
 - `handler.ts` - Main entry point with the `routes` array defining all endpoints
