@@ -33,3 +33,7 @@ npm run deploy       # Bump the manifest version and upload the bundle to Alga P
 - Backend code runs in a QuickJS WASM runtime, so it must be fully synchronous: no `async`/`await`, promises or timers. See [src/backend/CLAUDE.md](src/backend/CLAUDE.md).
 - The Alga gateway rejects any request whose method and path are not listed under `api.endpoints` in [manifest.json](manifest.json). Add an entry whenever you add a route or call a new `/swo/...` path.
 - The extension shows as **Unconfigured** after install until a SoftwareOne API endpoint and token are saved in its Settings tab.
+
+## License
+
+Licensed under the [Apache License, Version 2.0](LICENSE).
